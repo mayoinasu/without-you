@@ -1,0 +1,85 @@
+[gd_scene load_steps=11 format=3 uid="uid://doy3sm3qonn1"]
+
+[ext_resource type="Texture2D" uid="uid://didxulmcekgnj" path="res://images/room-1.png.png" id="1_oabld"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xehqc"]
+size = Vector2(1213.75, 66)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i7s6n"]
+size = Vector2(79, 1370)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oabld"]
+size = Vector2(1269.5, 249)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_splo0"]
+size = Vector2(160, 1455)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eq6nc"]
+size = Vector2(314, 634)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bpugw"]
+size = Vector2(357, 143.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gjjrj"]
+size = Vector2(129, 146)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vvxqx"]
+size = Vector2(116, 138)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cdpnt"]
+size = Vector2(142, 229)
+
+[node name="Node2D" type="Node2D"]
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+scale = Vector2(0.5, 0.5)
+transform = Transform2D(0.5, 0, 0, 0.5, 0, 0)
+
+[node name="Parallax2D" type="Parallax2D" parent="ParallaxBackground"]
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxBackground/Parallax2D"]
+position = Vector2(1152, 1440)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("1_oabld")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(600.875, 1441)
+shape = SubResource("RectangleShape2D_xehqc")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1163.5, 767)
+shape = SubResource("RectangleShape2D_i7s6n")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(635.25, 107.5)
+shape = SubResource("RectangleShape2D_oabld")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-49, 704.5)
+shape = SubResource("RectangleShape2D_splo0")
+
+[node name="bed" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(968, 446)
+shape = SubResource("RectangleShape2D_eq6nc")
+
+[node name="table" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(756, 1343)
+shape = SubResource("RectangleShape2D_bpugw")
+
+[node name="chair" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(734, 1202)
+shape = SubResource("RectangleShape2D_gjjrj")
+
+[node name="box" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(86, 1219)
+shape = SubResource("RectangleShape2D_vvxqx")
+
+[node name="waredrobe" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(85, 703.5)
+shape = SubResource("RectangleShape2D_cdpnt")
+
+[node name="waredrobe2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(222, 735)
+shape = SubResource("RectangleShape2D_cdpnt")

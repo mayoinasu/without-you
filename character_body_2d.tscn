@@ -1,0 +1,330 @@
+[gd_scene load_steps=37 format=3 uid="uid://cgtdy5vvd8tnh"]
+
+[ext_resource type="Texture2D" uid="uid://cif1tsf50jdol" path="res://character/Without you_front/front_0.png" id="1_f50pn"]
+[ext_resource type="Script" uid="uid://bs48aqqiimpsp" path="res://character_body_2d.gd" id="1_ij6vw"]
+[ext_resource type="Texture2D" uid="uid://cyj734t67i5ho" path="res://character/Without you_back/back_0.png" id="3_76bt2"]
+[ext_resource type="Texture2D" uid="uid://cjkjnr6ho8mxf" path="res://character/Without you_front/front_1.png" id="3_dd465"]
+[ext_resource type="Texture2D" uid="uid://dedil0xudtnpq" path="res://character/Without you_front/front_3.png" id="4_lhvu3"]
+[ext_resource type="Texture2D" uid="uid://204q866tt3g4" path="res://character/Without you_back/back_1.png" id="4_sxias"]
+[ext_resource type="Texture2D" uid="uid://b00cbwh2s38r4" path="res://character/Without you_front/front_2.png" id="5_4sjlk"]
+[ext_resource type="Texture2D" uid="uid://c82iq7necwhau" path="res://character/Without you_back/back_2.png" id="5_ucfvk"]
+[ext_resource type="Texture2D" uid="uid://b3ws7jiinyvlf" path="res://character/Without you_back/back_3.png" id="6_2dyae"]
+[ext_resource type="Texture2D" uid="uid://cnf87hreep7o4" path="res://character/without you_left (3)/left_0.png" id="10_2u5n8"]
+[ext_resource type="Texture2D" uid="uid://2mcioi2tqcrp" path="res://character/without you_left (3)/left_1.png" id="11_73nau"]
+[ext_resource type="Texture2D" uid="uid://b2oukqplqd652" path="res://character/without you_left (3)/left_2.png" id="12_skrk8"]
+[ext_resource type="Texture2D" uid="uid://vabfma7ge0as" path="res://character/without you_left (3)/left_3.png" id="13_ye16i"]
+[ext_resource type="Texture2D" uid="uid://duslxf072ligl" path="res://character/without you_right/right_0.png" id="14_75u2t"]
+[ext_resource type="Texture2D" uid="uid://ddwv3kg8iwvv6" path="res://character/without you_right/right_1.png" id="15_7qa1u"]
+[ext_resource type="Texture2D" uid="uid://dnpfxt7uw75o3" path="res://character/without you_right/right_2.png" id="16_8gu1l"]
+[ext_resource type="Texture2D" uid="uid://dqeejd3jerws6" path="res://character/without you_right/right_3.png" id="17_jsgy1"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_76bt2"]
+radius = 25.0
+height = 122.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qp52p"]
+resource_local_to_scene = true
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_f50pn")
+}],
+"loop": true,
+"name": &"stand",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_sxias")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ucfvk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2dyae")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_76bt2")
+}],
+"loop": true,
+"name": &"walking_back",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_dd465")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_4sjlk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_lhvu3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_f50pn")
+}],
+"loop": true,
+"name": &"walking_front",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_73nau")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_skrk8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ye16i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_2u5n8")
+}],
+"loop": true,
+"name": &"walking_left",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_7qa1u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_8gu1l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_jsgy1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_75u2t")
+}],
+"loop": true,
+"name": &"walking_right",
+"speed": 2.0
+}]
+
+[sub_resource type="Animation" id="Animation_sxias"]
+length = 0.001
+
+[sub_resource type="Animation" id="Animation_73nau"]
+resource_name = "stand"
+length = 0.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D:animation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["stand"]
+}
+
+[sub_resource type="Animation" id="Animation_76bt2"]
+length = 1.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D:animation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["walking_back"]
+}
+
+[sub_resource type="Animation" id="Animation_ucfvk"]
+length = 1.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D:animation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["walking_front"]
+}
+
+[sub_resource type="Animation" id="Animation_2dyae"]
+length = 1.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D:animation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["walking_left"]
+}
+
+[sub_resource type="Animation" id="Animation_2u5n8"]
+length = 1.2
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimatedSprite2D:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimatedSprite2D:animation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["walking_right"]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ucfvk"]
+_data = {
+&"RESET": SubResource("Animation_sxias"),
+&"stand": SubResource("Animation_73nau"),
+&"walking_back": SubResource("Animation_76bt2"),
+&"walking_front": SubResource("Animation_ucfvk"),
+&"walking_left": SubResource("Animation_2dyae"),
+&"walking_right": SubResource("Animation_2u5n8")
+}
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_76bt2"]
+animation = &"stand"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_7qa1u"]
+animation = &"walking_front"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_8gu1l"]
+animation = &"walking_back"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_jsgy1"]
+animation = &"walking_left"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_el80s"]
+animation = &"walking_right"
+
+[sub_resource type="AnimationNodeBlendSpace2D" id="AnimationNodeBlendSpace2D_oxcm1"]
+blend_point_0/node = SubResource("AnimationNodeAnimation_7qa1u")
+blend_point_0/pos = Vector2(0, 1)
+blend_point_1/node = SubResource("AnimationNodeAnimation_8gu1l")
+blend_point_1/pos = Vector2(0, -0.90000004)
+blend_point_2/node = SubResource("AnimationNodeAnimation_jsgy1")
+blend_point_2/pos = Vector2(-1, 0)
+blend_point_3/node = SubResource("AnimationNodeAnimation_el80s")
+blend_point_3/pos = Vector2(1, 0)
+blend_mode = 1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_sxias"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ucfvk"]
+advance_mode = 2
+advance_condition = &"is_walking"
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_ltww1"]
+states/stand/node = SubResource("AnimationNodeAnimation_76bt2")
+states/stand/position = Vector2(344.54022, 99.29378)
+states/walk/node = SubResource("AnimationNodeBlendSpace2D_oxcm1")
+states/walk/position = Vector2(501.2796, 100.80938)
+transitions = ["Start", "stand", SubResource("AnimationNodeStateMachineTransition_sxias"), "stand", "walk", SubResource("AnimationNodeStateMachineTransition_ucfvk")]
+graph_offset = Vector2(164.92082, -17.687593)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_76bt2"]
+size = Vector2(218, 20)
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+slide_on_ceiling = false
+script = ExtResource("1_ij6vw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-7, 181)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_76bt2")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(0.3, 0.3)
+sprite_frames = SubResource("SpriteFrames_qp52p")
+animation = &"stand"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_ucfvk")
+}
+
+[node name="AnimationTree" type="AnimationTree" parent="."]
+tree_root = SubResource("AnimationNodeStateMachine_ltww1")
+anim_player = NodePath("../AnimationPlayer")
+parameters/conditions/is_walking = false
+parameters/walk/blend_position = Vector2(0.24776506, 0.08482146)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
+position = Vector2(-6, -67)
+shape = SubResource("RectangleShape2D_76bt2")

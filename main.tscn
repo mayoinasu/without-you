@@ -1,0 +1,77 @@
+[gd_scene load_steps=12 format=3 uid="uid://decni15m5cbw6"]
+
+[ext_resource type="PackedScene" uid="uid://cgtdy5vvd8tnh" path="res://character_body_2d.tscn" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://b4khm3wbbyf4i" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://doy3sm3qonn1" path="res://background.tscn" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://8vu21edfkok7" path="res://origami.tscn" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://bf65177tnmbap" path="res://sketch.tscn" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://ctsf08su61iec" path="res://diary.tscn" id="6_7mycd"]
+[ext_resource type="AudioStream" uid="uid://b8hmnqb3ix5tx" path="res://without_you_bgm.wav" id="7_272bh"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7mycd"]
+radius = 115.15642
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7mycd"]
+size = Vector2(264, 44)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_272bh"]
+size = Vector2(311, 506)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5vw27"]
+size = Vector2(225, 128)
+
+[node name="main" type="Node2D"]
+script = ExtResource("1_h2yge")
+
+[node name="Node2D" parent="." instance=ExtResource("2_h2yge")]
+position = Vector2(2, 3)
+
+[node name="origami" parent="." instance=ExtResource("4_1bvp3")]
+position = Vector2(102, 738)
+scale = Vector2(0.25, 0.25)
+
+[node name="sketch" parent="." instance=ExtResource("5_lquwl")]
+position = Vector2(1034, 1261)
+rotation = 1.1117747
+scale = Vector2(0.15, 0.15)
+
+[node name="diary" parent="." instance=ExtResource("6_7mycd")]
+position = Vector2(630.99994, 1337)
+rotation = 0.36128315
+scale = Vector2(0.15, 0.15)
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(531, 755)
+shape = SubResource("CircleShape2D_7mycd")
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("1_0xm2m")]
+position = Vector2(542, 680)
+
+[node name="Area2D2" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(538, 915)
+shape = SubResource("RectangleShape2D_7mycd")
+
+[node name="bed" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bed"]
+position = Vector2(964.5, 501)
+shape = SubResource("RectangleShape2D_272bh")
+
+[node name="door" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="door"]
+position = Vector2(173, 186)
+shape = SubResource("RectangleShape2D_5vw27")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_272bh")
+autoplay = true
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_entered" from="Area2D2" to="." method="_on_area_2d_2_body_entered"]
+[connection signal="body_entered" from="bed" to="." method="_on_bed_body_entered"]
+[connection signal="body_entered" from="door" to="." method="_on_door_body_entered"]

@@ -1,0 +1,61 @@
+
+~ start
+Tutorial: CLICK to continue the dialogue
+Tutorial: SPACE to shows the tutorial
+Tutorial: use Keypad or WASD for walk
+=> END
+
+~ opening
+Hazel: ...
+Hazel: [speed=0.2]Oh... what a mess...
+Hazel: [speed=0.2]I should clean this room.
+Hazel: [speed=0.2]But I don't have the energy...
+Hazel: [speed=0.2]Maybe I'll just walk around for a bit.
+Hazel: [speed=0.2]Maybe something will make me [speed=0.1]feel… something.
+
+=> END
+
+~ origami
+Hazel: [speed=0.2]Ah... I remember this.
+Hazel: [speed=0.2]This is the origami you gave me...
+Hazel: [speed=0.2]I was really happy back then.
+Hazel: [speed=0.2]...I really miss you.
+Hazel: [speed=0.2]But I shouldn't think about you anymore.
+Hazel: [speed=0.2]Maybe I'll just leave it here.
+=> END
+
+~ sketch
+Hazel: [speed=0.2]Oh... this sketch...
+Hazel: [speed=0.2]I made this for your birthday.
+Hazel: [speed=0.2]You sounded so happy when I sent you the picture.
+Hazel: [speed=0.2]But I never got the chance to give it to you.
+Hazel: [speed=0.2]...Maybe it's better to leave it here.
+=> END
+
+~ diary
+Hazel: [speed=0.2]My diary...
+Hazel: [speed=0.2]Did you ever know how much I wrote about you in here?
+Hazel: [speed=0.2]I never told you how much I thought about you.
+Hazel: [speed=0.2]...Maybe you’ll never know.
+=> END
+
+~ ending
+Hazel: [speed=0.2]Maybe... I really can’t forget about you.
+Hazel: [speed=0.2]I wonder how you are right now.
+Hazel: [speed=0.2]Ah... I shouldn’t think about you now.
+Hazel: [speed=0.2]Maybe I can’t forget you, but I think I can learn to accept it.
+Hazel: [speed=0.2]You played a huge role in my life... but you’re not here anymore.
+Hazel: [speed=0.2]You can’t walk this path with me.
+Hazel: [speed=0.2]I hope you’re okay.
+Hazel: [speed=0.2]...I guess this is the best choice for both of us.
+Hazel: [speed=0.2]...
+Mayoinasu (Developer): Thank you for playing!! >⩊<
+=> END
+
+~ bed
+Hazel: It's too early to go to bed
+=> END
+
+~ door
+Hazel: I just came from outside, I think I want to stay inside.
+=> END

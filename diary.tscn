@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://ctsf08su61iec"]
+
+[ext_resource type="Script" uid="uid://beahh5kiqkru" path="res://diary.gd" id="1_avw01"]
+[ext_resource type="Texture2D" uid="uid://bu5uw34tgudhv" path="res://character/diary-1.png.png" id="2_2pslj"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wlrnk"]
+radius = 583.0
+height = 1378.0
+
+[node name="diary" type="Node2D"]
+script = ExtResource("1_avw01")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_2pslj")
+
+[node name="Area2D" type="Area2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+shape = SubResource("CapsuleShape2D_wlrnk")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
